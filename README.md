@@ -115,6 +115,17 @@ Kinds: unit, regression, integration (real tesseract + real ffmpeg against a gen
 fixture), e2e (real tools end-to-end through a real FIFO), shell. Mutation targets the two
 CLIs and the userscript.
 
+## Uninstall
+
+```bash
+bash install.sh --uninstall
+```
+
+Reverses every artifact the installer created: the `/usr/local/bin` symlinks, the two
+`qute-captcha` userscript symlinks, the generated bindings fragment, and the
+`config.source(...)` line it appended to `config.py`. A file or a line that is not
+ours is left alone.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
